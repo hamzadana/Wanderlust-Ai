@@ -1,0 +1,7 @@
+{
+  "name": "Wanderlust AI",
+  "description": "A minimalist, photo-first AI travel itinerary generator featuring style-based planning, map integration, and curated UGC feeds.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
